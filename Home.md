@@ -24,3 +24,6 @@ Tienda: GameStop
 * ✦ variable=_getch(); para leer una sola letra char
 * ✦ variable=_getche(); para leer una sola letra char y mostrarla en pantalla
 * ✦ getline para leer string con espaciado
+* ✦ (nombre de instancia del arreglo de la Struct)[i].(variable) Ejemplo:
+printf("\nNo. del nuevo item: %d", ítems[i].numit);
+			
