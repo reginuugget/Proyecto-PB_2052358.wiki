@@ -9,4 +9,6 @@ Tienda: GameStop
 * ♡ genit: género de ítem
 * ♡ consit: consolas compatibles con ítem
 * ♡ clasifit: clasificación de edad del ítem
+* ♡ system("cls"); se utiliza para limpiar pantalla y seguir con el programa
+* ♡ exit(1); se utiliza para salir del programa
 
