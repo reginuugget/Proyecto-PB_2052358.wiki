@@ -12,3 +12,15 @@ Tienda: GameStop
 * ♡ system("cls"); se utiliza para limpiar pantalla y seguir con el programa
 * ♡ exit(1); se utiliza para salir del programa
 
+☆_Recordatorios_!!
+
+* ✦ Las llaves de una **Struct** terminan con ;
+* ✦ Se utilizan ciclos for para leer o imprimir los arreglos
+* ✦ Los paréntesis de ciclos for no terminan con ;
+* ✦ %d para imprimir enteros
+* ✦ %f para imprimir flotantes
+* ✦ %s y .c_str() para imprimir string
+* ✦ cin.ignore(); si el programa se salta algún scanf_s o getline
+* ✦ variable=_getch(); para leer una sola letra char
+* ✦ variable=_getche(); para leer una sola letra char y mostrarla en pantalla
+* ✦ getline para leer string con espaciado
